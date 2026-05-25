@@ -1,0 +1,42 @@
+.header {
+  align-items: center;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+}
+
+.header__left,
+.header__center,
+.header__right {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.header__logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.header__link {
+  color: #333333;
+  font-size: 16px;
+}
+
+.header__link:hover {
+  color: #000000;
+}
+
+.header__button {
+  background-color: #222222;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  padding: 8px 14px;
+}
+
+.header__button:hover {
+  background-color: #000000;
+}
